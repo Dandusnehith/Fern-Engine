@@ -2,7 +2,7 @@
 
 *A cozy woodland exploration and life-simulation adventure*
 
-![Fernhollow]([docs/images/banner.png](https://github.com/Dandusnehith/Fern-Engine/blob/main/blob/main/docs/images/banner.png))
+![Fernhollow](blob/main/docs/images/banner.png))
 
 ## Overview
 
