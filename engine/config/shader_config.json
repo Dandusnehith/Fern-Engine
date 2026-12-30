@@ -1,0 +1,21 @@
+{
+    "shader_base_path": "../content",
+    "shader_extensions": {
+        "vert": ".vert",
+        "frag": ".frag"
+    },
+    "active_shader": "terrain",
+    "loaded_shaders": [
+        "terrain",
+        "standard",
+        "foliage",
+        "water"
+    ],
+    "uniforms": {
+        "uLightDir": [0.5, 1.0, 0.3],
+        "uLightColor": [1.0, 1.0, 1.0],
+        "uAmbientColor": [0.3, 0.4, 0.5],
+        "uFogStart": 10.0,
+        "uFogEnd": 100.0
+    }
+}

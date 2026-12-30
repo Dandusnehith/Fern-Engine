@@ -1,0 +1,80 @@
+# Build outputs
+build/
+dist/
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.o
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+*.cmake
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.sdf
+*.opensdf
+.vs/
+*.ipch/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled assets (generated)
+content/*.bin
+content/*.dds
+content/*.ktx
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Package manager
+vcpkg/
+packages/
+
+# Miniaudio build (if built locally)
+miniaudio_build/
+
+# Test outputs
+test_results/
+coverage/
+
+# Local config overrides
+config/local.json
+config/*.local.json
+
+# Shader cache
+shader_cache/
+*.spv
+
+# Profiler output
+*.prof
+*.trace
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
