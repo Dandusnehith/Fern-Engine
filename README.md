@@ -2,7 +2,7 @@
 
 *A cozy woodland exploration and life-simulation adventure*
 
-![Fernhollow](/blob/main/docs/images/banner.png)
+![Fernhollow](docs/images/banner.png)
 
 ## Overview
 
